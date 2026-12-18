@@ -51,7 +51,7 @@ static int button_probe(struct platform_device *pdev)
 }
 
 static const struct of_device_id button_of_ids[] = {
-    { .compatible = "my,button" },
+    { .compatible = "my,button" },40
     { /* sentinel */ }
 };
 MODULE_DEVICE_TABLE(of, button_of_ids);
